@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="348" height="60" viewBox="0 0 348 60" role="img" aria-label="Download the Babelfish manual as a PDF">
+  <rect x="1" y="1" width="346" height="58" rx="9" fill="#101c1d" stroke="#6ebe4a" stroke-width="2"/>
+  <path d="M32 21q-10-5-14-2v23q5-3 14 2 9-5 14-2V19q-4-3-14 2v23" fill="none" stroke="#9ad177" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="62" y="37" fill="#f7f6ef" font-family="Segoe UI,Arial,sans-serif" font-weight="bold" font-size="18">Download the manual</text>
+  <path d="M278 14v32" stroke="#597169"/>
+  <text x="312" y="36" text-anchor="middle" fill="#9ad177" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="bold">PDF</text>
+</svg>
