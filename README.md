@@ -8,7 +8,7 @@ Go to Network & Global<br>
 Set the unit IP address or blank it out for DHCP. We recommend making it static on your network to always know where it is or set a DHCP reservation in your DHCP server.<br><br>
 
 Model 42 also has WiFi built-in, you can set your SSID/Password here and it will attempt to connect to wifi. NOTE: Model 42 is only 2.4Ghz Wifi capable.<br><br>
-Read the GUIDE.md file for how to use Babelfish. This manual is also inside the configuration studio. <br><br>
+Read the [user manual (PDF)](Babelfish-Config-Studio-Manual.pdf) for how to use Babelfish. The longer [GUIDE.md](GUIDE.md) is also inside the configuration studio. <br><br>
 
 For more details email info@optimizedmedia.net
 
